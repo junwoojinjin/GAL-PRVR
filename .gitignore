@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Checkpoints / data / logs (distributed separately via Google Drive)
+*.ckpt
+*.pth
+*.pt
+results/
+results_RW/
+wandb/
+*.log
+
+# OS / editor
+.DS_Store
+*.swp
